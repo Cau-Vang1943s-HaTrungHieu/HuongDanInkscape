@@ -13,7 +13,15 @@ version = '1.0'
 
 extensions = [
     'sphinx.ext.duration',
+    'sphinx.ext.intersphinx',
 ]
+
+# Intersphinx allows this documentation to reference objects documented
+# by other Sphinx projects, such as Python and Sphinx itself.
+intersphinx_mapping = {
+    'python': ('https://docs.python.org/3/', None),
+    'sphinx': ('https://www.sphinx-doc.org/en/master/', None),
+}
 
 templates_path = ['_templates']
 exclude_patterns = []
