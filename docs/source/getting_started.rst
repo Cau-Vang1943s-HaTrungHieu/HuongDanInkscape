@@ -1,6 +1,11 @@
 Bắt đầu với Inkscape
 ====================
 
+.. image:: /_images/introduction/Inkscape_Logo.svg
+   :alt: Biểu trưng Inkscape
+   :width: 65%
+   :align: center
+
 Inkscape là phần mềm thiết kế đồ họa véc-tơ mã nguồn mở, có thể được sử dụng
 để tạo hình minh họa, biểu trưng, sơ đồ, áp phích và nhiều sản phẩm đồ họa khác.
 
